@@ -1,0 +1,18 @@
+# What each repository is held to. When this directory is deployed, the
+# server makes the narrative gnome's profiles and the pull request layer
+# from this file, and sets the gnome on each repository named here.
+#
+# One table for each repository, keyed "owner/name" on GitHub or
+# "forgejo:owner/name". `strictness` is one of:
+#
+#   off      judges nothing
+#   observe  judges, and posts nothing
+#   advise   posts a comment and a status that never fails
+#   gate     also fails the status on a failing verdict
+#
+# Name your own repository in place of example-org/example, and set it
+# above off when the review should run there.
+
+[repository."example-org/example"]
+gnomes = ["narrative"]
+strictness = "off"
