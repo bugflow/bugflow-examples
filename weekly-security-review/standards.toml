@@ -1,0 +1,13 @@
+# What each repository is held to. When this directory is deployed, the
+# server makes the weekly layer from this file, and runs the security
+# review once a week on each repository it names.
+#
+# `at` is where each week's period begins, in the server's timezone.
+# `spend`, if given, is what one week's review of a repository may
+# spend, such as "2 USD".
+
+[periodic.security-stocktake]
+reviewer = "security"
+repositories = []
+every = "weekly"
+at = "SUN 23:30"
